@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/caddy-siphon-reversed.png">
+    <img src="assets/caddy-siphon.png" alt="SIPhon /caddy" width="640">
+  </picture>
+</p>
+
 # caddy-siphon
 
 [Caddy](https://caddyserver.com) with the [layer4](https://github.com/mholt/caddy-l4) app baked in,
